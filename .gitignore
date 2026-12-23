@@ -15,7 +15,6 @@ docs
 coverage
 data
 junit.xml
-/sonar-project.properties
 openapi.yaml
 /openapi.yml
 !jest.config.js
