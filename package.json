@@ -65,6 +65,13 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/GrandlineX/bundle-loki"
+    "url": "git+https://github.com/GrandlineX/bundle-loki.git"
+  },
+  "homepage": "https://www.grandlinex.com/docs/packages/bundle-loki/",
+  "bugs": {
+    "url": "https://github.com/GrandlineX/bundle-loki/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
