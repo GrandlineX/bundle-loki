@@ -1,0 +1,5 @@
+services:
+  dev-loki:
+    image: grafana/loki:3.6.24
+    ports:
+      - "3100:3100"
