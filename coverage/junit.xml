@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="95" failures="0" errors="0" time="5.646852635">
+    <testsuite name="tests/core.test.ts" timestamp="2026-12-24T01:32:47.011Z" hostname="runnervmee2he" tests="78" failures="0" errors="0" skipped="2" time="5.04778375">
+        <testcase classname="tests/core.test.ts" name="start &gt; Clean start &gt; preload" time="0.002862918">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="start &gt; Clean start &gt; start kernel" time="1.009928093">
+            <system-out>
+[32m[I][2026-12-24 01:32:41](kernel) Starting Kernel[0m
+[32m[I][2026-12-24 01:32:41](kernel) ⊢ Code:           tkernel[0m
+[32m[I][2026-12-24 01:32:41](kernel) ⊢ Version:        4.0.0[0m
+[32m[I][2026-12-24 01:32:41](kernel) ⊢ Mode:           Prod[0m
+[32m[I][2026-12-24 01:32:41](kernel) ⊢ Mod count:      2[0m
+[32m[I][2026-12-24 01:32:41](kernel) ⊢ Action count:   1[0m
+[32m[I][2026-12-24 01:32:41](kernel) ⊢ Service count:  2[0m
+[32m[I][2026-12-24 01:32:41](kernel) ⊢ Log level:      0[0m
+[35m[D][2026-12-24 01:32:41](kernel) Run startup script[0m
+[35m[D][2026-12-24 01:32:41](kernel) Global folder for GLOBAL_FOLDER_DEV @/home/runner/work/bundle-loki/bundle-loki/data/config/TestKernel/dev created[0m
+[35m[D][2026-12-24 01:32:41](kernel) Global folder for GLOBAL_FOLDER_RES @/home/runner/work/bundle-loki/bundle-loki/res created[0m
+[35m[D][2026-12-24 01:32:41](kernel) Global folder for GLOBAL_FOLDER_RES_IMAGE @/home/runner/work/bundle-loki/bundle-loki/res/image created[0m
+[34m[V][2026-12-24 01:32:41](kernel) pre[0m
+
+[32m[I][2026-12-24 01:32:41](kernel) Startup script complete[0m
+[35m[D][2026-12-24 01:32:41](kernel) Run launcher[0m
+
+[34m[V][2026-12-24 01:32:41](kernel) core-load[0m
+
+[35m[D][2026-12-24 01:32:41](dbcore) no structure[0m
+
+[35m[D][2026-12-24 01:32:41](cache-inMemCache-core) Init cache:cache-inMemCache-core[0m
+
+[34m[V][2026-12-24 01:32:41](coreModule) run-before-service[0m
+
+[35m[D][2026-12-24 01:32:41](background-service) Starting[0m
+
+[34m[V][2026-12-24 01:32:41](kernel) load[0m
+
+[34m[V][2026-12-24 01:32:41](testBaseModuleModule) run-before-service[0m
+
+[35m[D][2026-12-24 01:32:41](BR:bridgeModule =&gt; testModule) connected[0m
+
+[35m[D][2026-12-24 01:32:41](testModuleModule) FirstTHIS[0m
+[35m[D][2026-12-24 01:32:41](testModuleModule) triggerBundleInit[0m
+
+[34m[V][2026-12-24 01:32:41](kernel) load[0m
+
+[35m[D][2026-12-24 01:32:41](testModuleModule) triggerBundleInit[0m
+
+[35m[D][2026-12-24 01:32:41](dbtestModule) no structure[0m
+
+[34m[V][2026-12-24 01:32:41](dbtestModule) no dependents,test_entity[0m
+
+[35m[D][2026-12-24 01:32:41](cache-inMemCache-testModule) Init cache:cache-inMemCache-testModule[0m
+
+[35m[D][2026-12-24 01:32:41](test-action) register[0m
+[34m[V][2026-12-24 01:32:41](testModuleModule) run-before-service[0m
+
+[35m[D][2026-12-24 01:32:41](background-service) Starting[0m
+
+[34m[V][2026-12-24 01:32:41](background-service) RUNNING[0m
+[34m[V][2026-12-24 01:32:41](background-service) run[0m
+
+[34m[V][2026-12-24 01:32:41](background-service) RUNNING[0m
+[34m[V][2026-12-24 01:32:41](background-service) run[0m
+
+[35m[D][2026-12-24 01:32:42](bridgeModuleModule) LaterTHIS[0m
+
+[34m[V][2026-12-24 01:32:42](bridgeModuleModule) run-before-service[0m
+
+[34m[V][2026-12-24 01:32:42](testModuleModule) run-startup[0m
+[34m[V][2026-12-24 01:32:42](bridgeModuleModule) run-startup[0m
+
+[34m[V][2026-12-24 01:32:42](coreModule) run-startup[0m
+
+[34m[V][2026-12-24 01:32:42](testBaseModuleModule) run-startup[0m
+
+[32m[I][2026-12-24 01:32:42](ex-test) Starting[0m
+
+[34m[V][2026-12-24 01:32:42](coreModule) run-final[0m
+
+[34m[V][2026-12-24 01:32:42](testBaseModuleModule) run-final[0m
+
+[34m[V][2026-12-24 01:32:42](testModuleModule) run-final[0m
+
+[34m[V][2026-12-24 01:32:42](bridgeModuleModule) run-final[0m
+
+[34m[V][2026-12-24 01:32:42](kernel) start[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="start &gt; Clean start &gt; kernel info" time="0.000501413">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="start &gt; Clean start &gt; kernel folder" time="0.000432434">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; kernel extend &gt; getChild empty" time="0.001167723">
+            <system-out>
+[31m[E][2026-12-24 01:32:42](kernel) G-ERR:,Module invaldimodname not found[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; kernel extend &gt; getOffline" time="0.000248432">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; kernel extend &gt; getAppCode" time="0.000801972">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; kernel extend &gt; getActionList" time="0.000208308">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; kernel extend &gt; getServiceList" time="0.000259854">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; log" time="0.000365591">
+            <system-out>
+[L][2026-12-24 01:32:42](kernel) log
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; debug" time="0.000258341">
+            <system-out>
+[35m[D][2026-12-24 01:32:42](kernel) debug[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; warn" time="0.000265775">
+            <system-out>
+[43m[30m[W][2026-12-24 01:32:42](kernel) warn[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; error" time="0.000247801">
+            <system-out>
+[31m[E][2026-12-24 01:32:42](kernel) error[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; verbose" time="0.000220801">
+            <system-out>
+[34m[V][2026-12-24 01:32:42](kernel) verbose[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; lError" time="0.000281614">
+            <system-out>
+[31m[E][2026-12-24 01:32:42](kernel) G-ERR:,TestError[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; log - object" time="0.000218917">
+            <system-out>
+[L][2026-12-24 01:32:42](kernel) [object Object],[object Object]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; log - object" time="0.000255996">
+            <system-out>
+[L][2026-12-24 01:32:42](kernel) [object Object],[object Object]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; log" time="0.000196536">
+            <system-out>
+[L][2026-12-24 01:32:42](testBaseModuleModule) log
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; debug" time="0.000180546">
+            <system-out>
+[35m[D][2026-12-24 01:32:42](testBaseModuleModule) debug[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; warn" time="0.000186317">
+            <system-out>
+[43m[30m[W][2026-12-24 01:32:42](testBaseModuleModule) warn[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; error" time="0.000223155">
+            <system-out>
+[31m[E][2026-12-24 01:32:42](testBaseModuleModule) error[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; verbose" time="0.000233204">
+            <system-out>
+[34m[V][2026-12-24 01:32:42](testBaseModuleModule) verbose[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; lError" time="0.000284089">
+            <system-out>
+[31m[E][2026-12-24 01:32:42](testBaseModuleModule) G-ERR:,TestError[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; log - object" time="0.000200052">
+            <system-out>
+[L][2026-12-24 01:32:42](testBaseModuleModule) [object Object],[object Object]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; log - object" time="0.000187769">
+            <system-out>
+[L][2026-12-24 01:32:42](testBaseModuleModule) [object Object],[object Object]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; DevMode &gt; switch" time="0.000289148">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; exist" time="0.000194151">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasPresenter" time="0.000241179">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasDb" time="0.000281264">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasCache" time="0.000243714">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasClient" time="0.000308895">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasServiceList" time="0.000831447">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; test_trigger" time="0.000377923">
+            <system-out>
+[L][2026-12-24 01:32:42](test_trigger) TestTriggerService triggered with payload:,
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasBridges" time="0.000292394">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; Bridge: (null):" time="0.000366241">
+            <system-out>
+[31m[E][2026-12-24 01:32:42](testModuleModule) G-ERR:,no bridge module found: modnotexist[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; exist" time="0.000132938">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasPresenter" time="0.000635552">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasDb" time="0.000202848">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasCache" time="0.000143356">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasClient" time="0.000142775">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasServiceList" time="0.000207186">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; test_trigger" time="0.000211834">
+            <system-out>
+[L][2026-12-24 01:32:42](test_trigger) TestTriggerService triggered with payload:,
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasBridges" time="0.000277075">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; Bridge: (testModule):" time="0.000265444">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Cache &gt; set" time="0.000441422">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Cache &gt; exist" time="0.000236892">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Cache &gt; get" time="0.000244475">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Cache &gt; del" time="0.000201775">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Crypto &gt; encrypt/decrypt" time="0.001116408">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Crypto &gt; seeded hash" time="0.000310989">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Crypto &gt; token gen" time="0.001077946">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Crypto &gt; keystore" time="0.001188893">
+            <system-out>
+[34m[V][2026-12-24 01:32:42](dbcore) no dependents,g_key[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Service &gt; test tates" time="0.000474433">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Service &gt; loop service cycle" time="2.003010226">
+            <system-out>
+[34m[V][2026-12-24 01:32:42](hello) RUNNING[0m
+
+[35m[D][2026-12-24 01:32:42](hello) try to stop service[0m
+
+[35m[D][2026-12-24 01:32:44](hello) Service Exit[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; getLogLevelFromString - all valid levels" time="0.000328722">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; getLogLevelFromString - unknown level throws" time="0.000281574">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; constructor with logLevel string" time="0.000190004">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; setLogLevel with string" time="0.000132707">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; setLogLevel with numeric LogLevel" time="0.000109534">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; isOnLevel" time="0.000177831">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; setNoColor disables ANSI codes in output" time="0.000553871">
+            <system-out>
+[E][2026-12-24 01:32:44](ch) msg
+[W][2026-12-24 01:32:44](ch) msg
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; setPrintTimestamp false omits timestamp" time="0.000346565">
+            <system-out>
+[L](ch) msg
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; printObject=true with primitive arg hits non-object branch" time="0.000387612">
+            <system-out>
+[L][2026-12-24 01:32:44](ch) [&quot;primitive string arg&quot;,42]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogChannel &gt; constructor with CoreLogger instance sets logger directly" time="0.000179955">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogChannel &gt; constructor with null sets logger to null" time="0.000154528">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; fromPW derives a 32-char key" time="0.000409273">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; constructor with invalid key length throws" time="0.000484442">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; isValid returns true for valid 32-char key" time="0.000142775">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; getUUID generates a valid UUID string" time="0.000295701">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; timeSavePWValidation - equal strings returns true" time="0.000170788">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; timeSavePWValidation - same length but different returns false" time="0.000115325">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; timeSavePWValidation - different lengths returns false" time="0.000107289">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; keyStoreLoad with non-existent id returns null" time="0.000127017">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; clientFromPW returns a client" time="0.000326569">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="the lines arrive in Loki" time="0">
+            <skipped/>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="end &gt; ShutDown &gt; exit kernel" time="2.002909099">
+            <system-out>
+[34m[V][2026-12-24 01:32:44](kernel) stop[0m
+
+[43m[30m[W][2026-12-24 01:32:44](kernel) goodbye[0m
+
+[32m[I][2026-12-24 01:32:44](ex-test) Stop[0m
+
+[35m[D][2026-12-24 01:32:44](background-service) try to stop service[0m
+
+[35m[D][2026-12-24 01:32:44](background-service) Service Exit[0m
+
+[35m[D][2026-12-24 01:32:44](cache-inMemCache-testModule) Clear cache:cache-inMemCache-testModule[0m
+
+[35m[D][2026-12-24 01:32:45](hello) try to stop service[0m
+
+[35m[D][2026-12-24 01:32:45](hello) Service Exit[0m
+
+[35m[D][2026-12-24 01:32:45](background-service) try to stop service[0m
+
+[35m[D][2026-12-24 01:32:45](background-service) Service Exit[0m
+
+[35m[D][2026-12-24 01:32:45](cache-inMemCache-core) Clear cache:cache-inMemCache-core[0m
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="end &gt; ShutDown &gt; cleanup" time="0.000578046">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="the last lines of the kernel arrive, too" time="0">
+            <skipped/>
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/loki.test.ts" timestamp="2026-12-24T01:32:47.032Z" hostname="runnervmee2he" tests="17" failures="0" errors="0" skipped="0" time="0.599068885">
+        <testcase classname="tests/loki.test.ts" name="LokiLogger &gt; sends lines with labels and in order" time="0.06930077">
+        </testcase>
+        <testcase classname="tests/loki.test.ts" name="LokiLogger &gt; reads the settings of the kernel, options count more" time="0.008751487">
+        </testcase>
+        <testcase classname="tests/loki.test.ts" name="LokiLogger &gt; only uses the console without an endpoint" time="0.001037842">
+        </testcase>
+        <testcase classname="tests/loki.test.ts" name="LokiLogger &gt; sends a full batch at once and splits long ones" time="0.081611984">
+        </testcase>
+        <testcase classname="tests/loki.test.ts" name="LokiLogger &gt; keeps the lines and tries again after status 500" time="0.109987408">
+        </testcase>
+        <testcase classname="tests/loki.test.ts" name="LokiLogger &gt; keeps the lines and tries again after status 429" time="0.104784697">
+        </testcase>
+        <testcase classname="tests/loki.test.ts" name="LokiLogger &gt; keeps the lines and tries again after status 401" time="0.105233632">
+        </testcase>
+        <testcase classname="tests/loki.test.ts" name="LokiLogger &gt; a server that starts later gets the lines, the oldest are dropped" time="0.054352992">
+        </testcase>
+        <testcase classname="tests/loki.test.ts" name="LokiLogger &gt; refused lines do not block the next ones" time="0.007069015">
+        </testcase>
+        <testcase classname="tests/loki.test.ts" name="LokiLogger &gt; does not wait forever for an answer" time="0.05141018">
+        </testcase>
+        <testcase classname="tests/loki.test.ts" name="util &gt; every value becomes a line" time="0.001200093">
+        </testcase>
+        <testcase classname="tests/loki.test.ts" name="util &gt; http://loki:3100 is http://loki:3100/loki/api/v1/push" time="0.000189352">
+        </testcase>
+        <testcase classname="tests/loki.test.ts" name="util &gt; http://loki:3100/ is http://loki:3100/loki/api/v1/push" time="0.00011272">
+        </testcase>
+        <testcase classname="tests/loki.test.ts" name="util &gt; https://host/sub/ is https://host/sub/loki/api/v1/push" time="0.000145942">
+        </testcase>
+        <testcase classname="tests/loki.test.ts" name="util &gt; https://host/loki/api/v1/push is https://host/loki/api/v1/push" time="0.000154838">
+        </testcase>
+        <testcase classname="tests/loki.test.ts" name="util &gt; takes the login out of the address" time="0.000206154">
+        </testcase>
+        <testcase classname="tests/loki.test.ts" name="util &gt; an error does not show the address" time="0.000954656">
+        </testcase>
+    </testsuite>
+</testsuites>
